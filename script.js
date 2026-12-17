@@ -21,6 +21,7 @@ reveals.forEach(el => {
 
 if (home) {
   const progress = document.querySelector('.reading-progress span');
+  const heroPhoto = document.querySelector('.hero-photo');
   const navigation = Array.from(document.querySelectorAll('.nav a[href^="#"]'));
   const sections = navigation.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
   let framePending = false;
@@ -28,6 +29,7 @@ if (home) {
     const max = document.documentElement.scrollHeight - window.innerHeight;
     const fraction = max > 0 ? Math.max(0, Math.min(1, window.scrollY / max)) : 0;
     if (progress) progress.style.transform = 'scaleX(' + fraction + ')';
+    if (heroPhoto) heroPhoto.style.setProperty('--hero-parallax', (reducedMotion.matches ? 0 : Math.min(18, Math.max(0, window.scrollY * .055))) + 'px');
     const reference = Math.min(window.innerHeight * .35, 260);
     const active = sections.filter(section => section.getBoundingClientRect().top <= reference).pop();
     navigation.forEach(link => {
