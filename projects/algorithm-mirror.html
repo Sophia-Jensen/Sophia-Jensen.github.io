@@ -6,7 +6,7 @@
   <meta name="description" content="Algorithm Mirror — Sophia Jensen's CU Boulder senior capstone on algorithmic transparency, user research, and data visualization.">
   <title>Algorithm Mirror | Sophia Jensen</title>
   <link rel="stylesheet" href="../style.css?v=20261217-2">
-  <link rel="stylesheet" href="../assets/algorithm-mirror.css?v=1">
+  <link rel="stylesheet" href="../assets/algorithm-mirror.css?v=2">
 </head>
 <body class="am-page" id="top">
   <header class="site-header">
@@ -41,7 +41,7 @@
 
     <nav class="am-jump" aria-label="Case study sections">
       <div class="container">
-        <a href="#my-role">My role</a><a href="#research">Research</a><a href="#findings">Findings</a><a href="#solution">Solution</a><a href="#showcase">Showcase</a><a href="#reflection">Reflection</a>
+        <a href="#my-role">My role</a><a href="#product">Product</a><a href="#research">Research</a><a href="#findings">Findings</a><a href="#solution">Solution</a><a href="#showcase">Showcase</a><a href="#reflection">Reflection</a>
       </div>
     </nav>
 
@@ -84,6 +84,40 @@
       </div>
     </section>
 
+    <section class="am-product" id="product">
+      <div class="container am-section am-enter">
+        <div class="am-split am-product-heading">
+          <div><span class="eyebrow">Final product</span><h2>Meet the<br><em>mirror.</em></h2></div>
+          <div class="am-prose"><p class="am-lead">What would your feed look like if you could see it as data?</p><p>Our team's dashboard turns feed activity into visual comparisons, platform-level breakdowns, and opportunities to reflect on what users actually engage with.</p></div>
+        </div>
+        <div class="am-gallery" data-gallery>
+          <div class="am-gallery-controls" aria-label="Dashboard preview">
+            <button type="button" data-preview="youtube" aria-pressed="true">Platform insights</button>
+            <button type="button" data-preview="reddit" aria-pressed="false">Shown vs. chosen</button>
+            <button type="button" data-preview="reflection" aria-pressed="false">Reflection tools</button>
+          </div>
+          <figure class="am-preview" data-panel="youtube">
+            <a href="../assets/algorithm-mirror-dashboard-youtube.webp" target="_blank" rel="noopener" aria-label="Open the YouTube dashboard screenshot at full size"><img src="../assets/algorithm-mirror-dashboard-youtube.webp" width="1226" height="688" loading="lazy" alt="YouTube dashboard comparing topics shown versus watched, with tone breakdown, top channels and activity over time"></a>
+            <figcaption><div><strong>Platform insights</strong><p>Explore topics, tone, top channels, and changes in activity over time, all within one platform.</p></div><a href="../assets/algorithm-mirror-dashboard-youtube.webp" target="_blank" rel="noopener">Enlarge ↗</a></figcaption>
+          </figure>
+          <figure class="am-preview" data-panel="reddit">
+            <a href="../assets/algorithm-mirror-dashboard-reddit.webp" target="_blank" rel="noopener" aria-label="Open the Reddit dashboard screenshot at full size"><img src="../assets/algorithm-mirror-dashboard-reddit.webp" width="1924" height="598" loading="lazy" alt="Reddit dashboard showing side-by-side bars for feed topics and what a user upvoted or saved, including sports, finance, technology and health"></a>
+            <figcaption><div><strong>Shown vs. chosen</strong><p>Compare what the feed delivers with what a user actually upvotes, saves, or watches.</p></div><a href="../assets/algorithm-mirror-dashboard-reddit.webp" target="_blank" rel="noopener">Enlarge ↗</a></figcaption>
+          </figure>
+          <figure class="am-preview" data-panel="reflection">
+            <a href="../assets/algorithm-mirror-dashboard-features.webp" target="_blank" rel="noopener" aria-label="Open the reflection tools screenshot at full size"><img src="../assets/algorithm-mirror-dashboard-features.webp" width="1968" height="880" loading="lazy" alt="Presentation slide illustrating two features: a plain-English AI summary of feed patterns and a game comparing guessed and measured topic mixes"></a>
+            <figcaption><div><strong>Reflection tools</strong><p>An AI-generated summary and a guessing activity invite users to reflect on patterns rather than assume their feeds represent their preferences.</p></div><a href="../assets/algorithm-mirror-dashboard-features.webp" target="_blank" rel="noopener">Enlarge ↗</a></figcaption>
+          </figure>
+        </div>
+        <p class="am-note am-preview-note">Screenshots of the team's final dashboard and feature presentation. They show example individual results, not the aggregate study findings. These are previews, not a live connection to participant data.</p>
+        <details class="am-prototype">
+          <summary><span><span class="eyebrow">Early design work · Team Figma draft</span><strong>Explore the original wireframes</strong></span><span class="am-disclosure-icon" aria-hidden="true">+</span></summary>
+          <div class="am-figma"><iframe title="Algorithm Mirror front-end rough draft in Figma" data-src="https://embed.figma.com/design/cLGHIUzFUAlJjNT5gDMVMS/Algorithm-Mirror-Front-End-Rough-Draft?node-id=0-1&amp;embed-host=share" loading="lazy" allowfullscreen></iframe></div>
+          <p class="am-note">This is our team's early front-end design, not the final dashboard. <a href="https://www.figma.com/design/cLGHIUzFUAlJjNT5gDMVMS/Algorithm-Mirror-Front-End-Rough-Draft?node-id=0-1" target="_blank" rel="noopener">Open in Figma ↗</a> if the embedded file requires access.</p>
+        </details>
+      </div>
+    </section>
+
     <section class="am-tint" id="research">
       <div class="container am-section am-enter">
         <span class="eyebrow">User research</span>
@@ -106,8 +140,8 @@
           </article>
           <article class="am-expert-card">
             <figure>
-              <a href="../assets/algorithm-mirror-expert-poster.jpg" target="_blank" rel="noopener"><img src="../assets/algorithm-mirror-expert-poster.jpg" alt="The team's How Do Algorithms Recommend? research poster, photographed at the showcase" width="1125" height="1500" loading="lazy"></a>
-              <figcaption>Expert interview themes, synthesized by the research team.</figcaption>
+              <a href="../assets/algorithm-mirror-interview.webp" target="_blank" rel="noopener"><img src="../assets/algorithm-mirror-interview.webp" alt="The team’s original expert interview infographic: How Do Algorithms Recommend?" width="1638" height="2048" loading="lazy"></a>
+              <figcaption>Original team infographic · Select to enlarge.</figcaption>
             </figure>
             <div>
               <span class="eyebrow">Expert perspectives</span>
@@ -116,6 +150,23 @@
               <p>The interviews reminded us that exposure does not equal choice, and engagement does not necessarily mean enjoyment. Those distinctions shaped how we interpreted feed data.</p>
             </div>
           </article>
+        </div>
+        <div class="am-survey-feature">
+          <div class="am-infographic-copy">
+            <span class="eyebrow">My work · Original survey infographic</span>
+            <h3>Making the findings<br><em>accessible.</em></h3>
+            <p>I turned the cleaned survey results into a single visual story that compared platform usage, reasons for using each platform, sentiment, perceived control and what users wanted from their feeds.</p>
+            <div class="am-infographic-stats">
+              <div><strong>95%</strong><span>of respondents selected YouTube among their most-used platforms.</span></div>
+              <div><strong>35%</strong><span>of respondents answering about X reported little or no control over what the algorithm showed.</span></div>
+            </div>
+            <p>Three recurring themes in the open-ended responses were more personalized content, fewer ads and clickbait, and more authentic, trustworthy content.</p>
+            <a class="project-link" href="../assets/algorithm-mirror-survey.webp" target="_blank" rel="noopener">View my infographic in full <span class="project-arrow">↗</span></a>
+          </div>
+          <figure class="am-infographic">
+            <a href="../assets/algorithm-mirror-survey.webp" target="_blank" rel="noopener"><img src="../assets/algorithm-mirror-survey.webp" width="1559" height="2200" loading="lazy" alt="Sophia's original What Our Survey Revealed poster, with charts about platform usage, reasons for use, perceived sentiment, control and open-ended survey themes based on 80 valid responses"></a>
+            <figcaption>My original infographic · 80 valid survey responses · November 2026</figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -127,7 +178,7 @@
       <div class="am-findings-grid">
         <article class="am-finding-feature">
           <span class="eyebrow">Extension pilot · First Look</span>
-          <div class="am-ring" aria-hidden="true"><span>45<small>%</small></span></div>
+          <div class="am-ring" role="img" aria-label="45 percent"><span>45<small>%</small></span></div>
           <h3>of the estimated feed mix was assigned to the wrong topics, on average.</h3>
           <p>Four pilot participants made 10 blind guesses about their feed's topic distribution before seeing their data. They identified their top topic correctly in 7 of 10 guesses, but misestimated how much of the feed it represented.</p>
         </article>
@@ -170,8 +221,12 @@
         </div>
         <div class="am-details">
           <details>
-            <summary>View our original system architecture diagram <span aria-hidden="true">↘</span></summary>
-            <figure><a href="../assets/algorithm-mirror-architecture.jpg" target="_blank" rel="noopener"><img src="../assets/algorithm-mirror-architecture.jpg" alt="Photograph of the team's system architecture diagram connecting the browser extension, server, classifier, and dashboard" width="1500" height="1125" loading="lazy"></a><figcaption>Technical architecture prepared by the team and displayed at the showcase. Select the image to enlarge.</figcaption></figure>
+            <summary>View our system workflow diagram <span aria-hidden="true">↘</span></summary>
+            <figure><a href="../assets/algorithm-mirror-workflow.webp" target="_blank" rel="noopener"><img src="../assets/algorithm-mirror-workflow.webp" alt="Team workflow diagram illustrating data capture in the browser, storage and AI classification on the server, and dashboard features" width="2048" height="1143" loading="lazy"></a><figcaption>Original team workflow diagram. Select to enlarge.</figcaption></figure>
+          </details>
+          <details>
+            <summary>View our database schema <span aria-hidden="true">↘</span></summary>
+            <figure><a href="../assets/algorithm-mirror-er.webp" target="_blank" rel="noopener"><img src="../assets/algorithm-mirror-er.webp" alt="Team entity relationship diagram showing database tables for items, impressions, topic and tone labels, participants and dashboard features" width="2048" height="1157" loading="lazy"></a><figcaption>Original team entity relationship diagram. Select to enlarge.</figcaption></figure>
           </details>
         </div>
       </div>
@@ -217,6 +272,27 @@
   <footer class="contact am-footer"><div class="container"><div class="copyright"><span>© 2026 Sophia Jensen</span><a href="#top">Back to top ↑</a></div></div></footer>
   <script>
     (() => {
+      const gallery = document.querySelector('[data-gallery]');
+      if (gallery) {
+        const controls = [...gallery.querySelectorAll('[data-preview]')];
+        const panels = [...gallery.querySelectorAll('[data-panel]')];
+        const show = key => {
+          controls.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.preview === key)));
+          panels.forEach(panel => {
+            panel.hidden = panel.dataset.panel !== key;
+          });
+        };
+        gallery.classList.add('am-gallery-ready');
+        controls.forEach(button => button.addEventListener('click', () => show(button.dataset.preview)));
+        show('youtube');
+      }
+      const prototype = document.querySelector('.am-prototype');
+      if (prototype) {
+        prototype.addEventListener('toggle', () => {
+          const frame = prototype.querySelector('iframe');
+          if (prototype.open && !frame.hasAttribute('src')) frame.src = frame.dataset.src;
+        });
+      }
       const elements = [...document.querySelectorAll('.am-enter')];
       if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
       document.body.classList.add('am-motion');
