@@ -1,1 +1,235 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Algorithm Mirror | Sophia Jensen</title><link rel="stylesheet" href="../style.css"></head><body><header class="site-header"><a href="../index.html" class="brand">Sophia Jensen</a><nav class="nav" aria-label="Main navigation"><a href="../index.html#work">Work</a><a href="../index.html#about">About</a><a href="../resume.html">Résumé</a><a href="../index.html#contact">Contact</a></nav></header><main class="container"><div class="case-header"><a href="../index.html#work" class="small-link">← Back to selected work</a><div class="eyebrow" style="margin-top:55px">SENIOR CAPSTONE · AI · 2026</div><h1 class="page-title">Algorithm Mirror<span style="color:var(--pink)">.</span></h1><p class="page-lead">Investigating how algorithmic feeds influence what people see.</p></div><div class="case-grid"><div class="case-visual"><span class="eyebrow">Authentic project materials only</span><strong>ALGORITHM MIRROR</strong><div class="notice">Original photos, diagrams, screenshots, or visualizations will be added here. No AI-generated imagery is used.</div></div><article class="case-story"><section><span class="eyebrow">01 / Context</span><h2>Overview</h2><p>A senior capstone concept exploring ways for users to better understand recurring themes and recommendation patterns in their social media feeds.</p></section><section><span class="eyebrow">02 / Process</span><h2>Research & methods</h2><p>Platform feasibility research, user needs research, surveys, and concept development as part of a team project.</p></section><section><span class="eyebrow">03 / Analysis</span><h2>What I explored</h2><p>A key challenge is identifying feasible and responsible approaches to collecting and interpreting feed data across platforms.</p></section><section><span class="eyebrow">04 / Next</span><h2>Deliverables & updates</h2><p>This ongoing project will be updated with our real research materials, design mockups, working features, and any validated findings.</p></section><section><p class="notice">This is a work-in-progress case study. Content is deliberately limited to confirmed project information; project visuals and final outcomes will be added after review.</p></section></article></div></main><footer class="contact" style="padding:50px 0"><div class="container"><div class="copyright" style="margin:0"><span>© 2026 Sophia Jensen</span><a href="../index.html#work">← More projects</a></div></div></footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Algorithm Mirror — Sophia Jensen's CU Boulder senior capstone on algorithmic transparency, user research, and data visualization.">
+  <title>Algorithm Mirror | Sophia Jensen</title>
+  <link rel="stylesheet" href="../style.css?v=20261217-2">
+  <link rel="stylesheet" href="../assets/algorithm-mirror.css?v=1">
+</head>
+<body class="am-page" id="top">
+  <header class="site-header">
+    <a href="../index.html" class="brand">Sophia Jensen</a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="../index.html#work">Work</a><a href="../index.html#about">About</a><a href="../resume.html">Résumé</a><a href="../index.html#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section class="container am-hero">
+      <a href="../index.html#work" class="small-link">← Back to selected work</a>
+      <div class="am-hero-grid">
+        <div class="am-hero-copy">
+          <p class="eyebrow am-kicker">Senior capstone &nbsp;·&nbsp; Fall 2026</p>
+          <h1>Algorithm<br>Mirror<span>.</span></h1>
+          <p class="am-tagline">See what the algorithm<br>sees in you.</p>
+          <p class="am-intro">A browser extension and interactive dashboard that help people understand what their social media feeds actually show them, rather than simply assuming their feeds reflect their interests.</p>
+          <a href="#my-role" class="project-link">Explore my contributions <span class="project-arrow">↘</span></a>
+        </div>
+        <figure class="am-hero-photo">
+          <img src="../assets/algorithm-mirror-team.jpg" alt="The six members of the Algorithm Mirror capstone team standing around their presentation display at the CU Boulder Information Science Showcase" width="1500" height="1125" fetchpriority="high">
+          <figcaption>CU Boulder Information Science Showcase · December 2, 2026</figcaption>
+        </figure>
+      </div>
+      <div class="am-meta">
+        <div><span class="eyebrow">My role</span><strong>User research, data analysis &amp; visualization</strong></div>
+        <div><span class="eyebrow">Team</span><strong>Six Information Science students</strong></div>
+        <div><span class="eyebrow">Research tools</span><strong>Qualtrics · Google Sheets · interviews</strong></div>
+        <div><span class="eyebrow">Project</span><strong>INFO 4700 · CU Boulder</strong></div>
+      </div>
+    </section>
+
+    <nav class="am-jump" aria-label="Case study sections">
+      <div class="container">
+        <a href="#my-role">My role</a><a href="#research">Research</a><a href="#findings">Findings</a><a href="#solution">Solution</a><a href="#showcase">Showcase</a><a href="#reflection">Reflection</a>
+      </div>
+    </nav>
+
+    <section class="am-summary am-enter">
+      <div class="container">
+        <div class="am-summary-head">
+          <div><span class="eyebrow">Project in numbers</span><h2>From questions<br>to <em>evidence.</em></h2></div>
+          <p>We investigated how people perceive personalization through a survey and, separately, tested a working tool that measured real feed activity.</p>
+        </div>
+        <div class="am-stats">
+          <div><strong>80</strong><span>valid survey responses</span></div>
+          <div><strong>6</strong><span>extension pilot participants</span></div>
+          <div><strong>5,090</strong><span>feed impressions recorded</span></div>
+          <div><strong>485</strong><span>engaged items recorded</span></div>
+        </div>
+        <p class="am-source">The survey and extension pilot were separate samples. Pilot data was collected November 16–December 1, 2026. Source: team final report, December 4, 2026.</p>
+      </div>
+    </section>
+
+    <section class="container am-section am-enter" id="my-role">
+      <div class="am-split">
+        <div>
+          <span class="eyebrow">The problem</span>
+          <h2>We scroll.<br>But do we know<br><em>what we're seeing?</em></h2>
+        </div>
+        <div class="am-prose">
+          <p class="am-lead">Social media recommendations are constantly changing, but users rarely have a clear way to measure what their own feeds are showing them.</p>
+          <p>We wanted to make this process more visible without claiming to know a platform’s internal recommendation algorithm. Instead of reverse-engineering it, our team focused on observing what appears on a person’s screen and presenting those patterns in a way they can understand.</p>
+          <p>For me, the most interesting part was the gap between how people think their feeds work and the information they actually encounter.</p>
+        </div>
+      </div>
+      <div class="am-role">
+        <div class="am-role-header"><div><span class="eyebrow">My individual contributions</span><h3>On the research side.</h3></div><p>I worked alongside Aubrey on user research while other teammates led the extension, dashboard, and backend development.</p></div>
+        <div class="am-role-grid">
+          <article><span class="am-role-marker" aria-hidden="true">✳</span><h4>Survey design</h4><p>Co-developed and revised platform-specific Qualtrics questions to capture social media habits, perceptions, and desired improvements.</p></article>
+          <article><span class="am-role-marker" aria-hidden="true">✳</span><h4>Data cleaning &amp; analysis</h4><p>Helped address fraudulent submissions, reviewed the cleaned dataset, and identified patterns across 80 valid responses.</p></article>
+          <article><span class="am-role-marker" aria-hidden="true">✳</span><h4>Expert interviews</h4><p>Researched faculty expertise, helped develop the interview guide, and interviewed Dr. Natasha Shrikant with Aubrey.</p></article>
+          <article><span class="am-role-marker" aria-hidden="true">✳</span><h4>Data storytelling</h4><p>Created the survey findings infographic and helped communicate the methods, solution, and findings in our presentation and showcase.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="am-tint" id="research">
+      <div class="container am-section am-enter">
+        <span class="eyebrow">User research</span>
+        <h2>Listening before<br><em>building.</em></h2>
+        <div class="am-split am-research-intro">
+          <p class="am-lead">We needed to understand how users experience recommendation systems, what they perceive as missing, and whether a transparency tool could be meaningful to them.</p>
+          <div class="am-prose"><p>Our Qualtrics survey focused on LinkedIn, Reddit, X, and YouTube. Respondents selected their most-used platforms and answered questions about usage, recommendations, perceived control, and what they wanted their feeds to do differently.</p></div>
+        </div>
+        <div class="am-research-grid">
+          <article class="am-survey-card">
+            <span class="eyebrow">Data quality</span>
+            <h3>Separating signal<br>from noise.</h3>
+            <p>Our raw survey export included a large number of bot submissions. We removed suspicious and duplicate responses rather than risk drawing conclusions from unreliable data.</p>
+            <div class="am-cleaning" aria-label="Approximately 1,051 raw survey submissions reduced to 80 valid responses after cleaning">
+              <div><strong>~1,051</strong><span>raw submissions</span></div>
+              <span class="am-down" aria-hidden="true">↓</span>
+              <div class="am-cleaned"><strong>80</strong><span>valid responses</span></div>
+            </div>
+            <p class="am-note">The cleaned responses were organized by platform in Google Sheets for comparison and visualization.</p>
+          </article>
+          <article class="am-expert-card">
+            <figure>
+              <a href="../assets/algorithm-mirror-expert-poster.jpg" target="_blank" rel="noopener"><img src="../assets/algorithm-mirror-expert-poster.jpg" alt="The team's How Do Algorithms Recommend? research poster, photographed at the showcase" width="1125" height="1500" loading="lazy"></a>
+              <figcaption>Expert interview themes, synthesized by the research team.</figcaption>
+            </figure>
+            <div>
+              <span class="eyebrow">Expert perspectives</span>
+              <h3>Beyond the numbers.</h3>
+              <p>Our research drew on perspectives from Dr. Tobias Hopp, Dr. Chris Vargo, and Dr. Natasha Shrikant. I helped prepare questions and participated in the interview with Dr. Shrikant.</p>
+              <p>The interviews reminded us that exposure does not equal choice, and engagement does not necessarily mean enjoyment. Those distinctions shaped how we interpreted feed data.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="container am-section am-enter" id="findings">
+      <span class="eyebrow">Research findings</span>
+      <h2>What the feed<br><em>actually showed.</em></h2>
+      <p class="am-lead am-wide-copy">Our survey explored attitudes toward recommendation systems. The separate extension pilot compared those kinds of perceptions with observed feed patterns.</p>
+      <div class="am-findings-grid">
+        <article class="am-finding-feature">
+          <span class="eyebrow">Extension pilot · First Look</span>
+          <div class="am-ring" aria-hidden="true"><span>45<small>%</small></span></div>
+          <h3>of the estimated feed mix was assigned to the wrong topics, on average.</h3>
+          <p>Four pilot participants made 10 blind guesses about their feed's topic distribution before seeing their data. They identified their top topic correctly in 7 of 10 guesses, but misestimated how much of the feed it represented.</p>
+        </article>
+        <div class="am-findings-right">
+          <article class="am-compare">
+            <span class="eyebrow">Extension pilot · Shown vs. chosen</span>
+            <h3>Exposure isn't the same as choice.</h3>
+            <p>Combined share of finance, health, news, and politics in the pilot's feed and engagement data.</p>
+            <div class="am-comparison" role="img" aria-label="Finance, health, news, and politics: 16 percent of feed content shown, compared with 3 percent of content selected by participants. Chart scale from 0 to 20 percent.">
+              <div class="am-bar-row"><span>Shown</span><div class="am-track"><i style="--bar-size:80%;"></i></div><strong>16%</strong></div>
+              <div class="am-bar-row chosen"><span>Chosen</span><div class="am-track"><i style="--bar-size:15%;"></i></div><strong>3%</strong></div>
+              <div class="am-axis"><span></span><div><span>0%</span><span>5%</span><span>10%</span><span>15%</span><span>20%</span></div><span></span></div>
+            </div>
+          </article>
+          <article class="am-survey-finding">
+            <span class="eyebrow">Separate user survey</span>
+            <strong>~3 / 5</strong>
+            <h3>Perceived control over recommendations.</h3>
+            <p>Respondents felt they had some control, but the broader project raised questions about how accurately users understand the content they receive.</p>
+          </article>
+        </div>
+      </div>
+      <p class="am-source">Data: Algorithm Mirror final report, December 4, 2026. The extension results are exploratory, not representative of social media users generally. The survey respondents and extension participants were separate groups.</p>
+    </section>
+
+    <section class="am-system" id="solution">
+      <div class="container am-section am-enter">
+        <span class="eyebrow">Our team's solution</span>
+        <h2>From the feed<br>to <em>the dashboard.</em></h2>
+        <p class="am-lead am-wide-copy">Algorithm Mirror observes the output of recommendation systems. The team built a functioning Chrome extension, data pipeline, AI classifier, and private dashboard.</p>
+        <div class="am-pipeline" aria-label="Feed data moves from collection to secure storage to classification to visualization">
+          <article><span class="am-stage">1</span><h3>Capture</h3><p>A browser extension records feed impressions and engagement signals as users browse normally.</p><div class="am-tech">Chrome extension</div></article>
+          <article><span class="am-stage">2</span><h3>Store</h3><p>Data is buffered locally, synced to a server, and associated with a random participant token.</p><div class="am-tech">FastAPI · PostgreSQL</div></article>
+          <article><span class="am-stage">3</span><h3>Classify</h3><p>The classifier labels content using 13 topic categories and five tone categories.</p><div class="am-tech">Jev AI classifier</div></article>
+          <article><span class="am-stage">4</span><h3>Reveal</h3><p>Participants explore their own topic mix, tone, advertising, repetition, and shown-versus-engaged comparisons.</p><div class="am-tech">Interactive dashboard</div></article>
+        </div>
+        <div class="am-system-foot">
+          <p><strong>Platform coverage:</strong> YouTube, Reddit, X, LinkedIn, and Instagram, with collection methods and coverage varying by platform and device.</p>
+          <p><strong>Privacy:</strong> Participant tokens replaced names and email addresses. The team discarded original post text after classification, while recognizing that feed metadata can still be sensitive.</p>
+        </div>
+        <div class="am-details">
+          <details>
+            <summary>View our original system architecture diagram <span aria-hidden="true">↘</span></summary>
+            <figure><a href="../assets/algorithm-mirror-architecture.jpg" target="_blank" rel="noopener"><img src="../assets/algorithm-mirror-architecture.jpg" alt="Photograph of the team's system architecture diagram connecting the browser extension, server, classifier, and dashboard" width="1500" height="1125" loading="lazy"></a><figcaption>Technical architecture prepared by the team and displayed at the showcase. Select the image to enlarge.</figcaption></figure>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="container am-section am-enter" id="showcase">
+      <div class="am-split am-showcase-heading">
+        <div><span class="eyebrow">Presenting the project</span><h2>Bringing the<br>research <em>to life.</em></h2></div>
+        <div class="am-prose"><p>I designed the survey findings infographic to make the results easy to understand for both technical and nontechnical audiences. Our team also created graphics about the expert interviews, extension findings, and system architecture.</p><p>We presented Algorithm Mirror at our final class presentation and demonstrated the project at the CU Boulder Information Science Showcase on December 2, 2026.</p></div>
+      </div>
+      <figure class="am-showcase-photo">
+        <a href="../assets/algorithm-mirror-showcase.jpg" target="_blank" rel="noopener"><img src="../assets/algorithm-mirror-showcase.jpg" alt="Algorithm Mirror showcase table with a laptop, survey findings poster, expert interview poster, extension findings, and system diagrams" width="1500" height="1125" loading="lazy"></a>
+        <figcaption>Our showcase materials, including the survey findings poster I designed, the team's other research posters, and technical documentation.</figcaption>
+      </figure>
+    </section>
+
+    <section class="am-tint" id="reflection">
+      <div class="container am-section am-enter">
+        <span class="eyebrow">Reflection &amp; next steps</span>
+        <h2>Transparency isn't<br><em>the whole answer.</em></h2>
+        <div class="am-split">
+          <div class="am-prose"><p class="am-lead">This project made me reflect more critically on my own digital habits and the importance of communicating what data can and cannot tell us.</p><p>As a social media user myself, it was easy to relate to the experiences we were studying. It was also important to recognize that my own experience is not representative of everyone else's. I learned how research, data quality, and thoughtful visualization can work together to make a complex system more accessible.</p></div>
+          <div class="am-limits">
+            <h3>What we would improve</h3>
+            <ul>
+              <li>Recruit a larger, more diverse participant group and collect data over a longer period.</li>
+              <li>Complete the planned treatment phase, formal usability testing, and participant interviews to evaluate whether the tool changes users' understanding or behavior.</li>
+              <li>Improve classification reliability, particularly for tone; the small hand-labeled test set yielded roughly 90% topic accuracy and 73% tone accuracy.</li>
+              <li>Explore better mobile coverage and continue evaluating the privacy implications of collecting feed data.</li>
+            </ul>
+            <p class="am-note">Algorithm Mirror measures content exposure and engagement patterns. It cannot establish why a platform recommended a particular post or what a user believes.</p>
+          </div>
+        </div>
+        <p class="am-source">Case study based on the team's final paper, technical documentation and showcase materials. The extension pilot involved six participants with varying collection periods; formal usability testing and the planned experimental treatment were not completed within the semester.</p>
+      </div>
+    </section>
+
+    <section class="container am-next">
+      <a href="../index.html#work" class="small-link">← All selected work</a>
+      <a href="sql-analysis.html" class="am-next-link"><span><span class="eyebrow">Next project</span><strong>Sweet Spot<span>.</span></strong></span><span class="am-next-arrow" aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+  <footer class="contact am-footer"><div class="container"><div class="copyright"><span>© 2026 Sophia Jensen</span><a href="#top">Back to top ↑</a></div></div></footer>
+  <script>
+    (() => {
+      const elements = [...document.querySelectorAll('.am-enter')];
+      if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      document.body.classList.add('am-motion');
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('am-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {threshold: 0.04, rootMargin: '0px 0px -12px 0px'});
+      elements.forEach(element => observer.observe(element));
+    })();
+  </script>
+</body>
+</html>
